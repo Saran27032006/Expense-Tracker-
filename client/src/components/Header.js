@@ -1,9 +1,9 @@
-import React from 'react'
+import React from 'react';
 
 export const Header = () => {
   return (
-    <h2>
-      Expense Tracker
-    </h2>
-  )
-}
+    <div style={{ padding: "20px", fontSize: "24px", fontWeight: "bold" }}>
+      💰 Expense Tracker Dashboard
+    </div>
+  );
+};
